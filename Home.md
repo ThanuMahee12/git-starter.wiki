@@ -35,8 +35,9 @@ A minimal GitHub project starter with essential Git/GitHub files and automated v
 
 ## Guides
 
-- [Getting Started](Getting-Started)
-- [Auto Release Workflow](Auto-Release-Workflow)
+- [Getting Started](Getting-Started) - Setup and customization
+- [Understanding Git Files](Understanding-Git-Files) - Learn about each file, why it's useful, and when to use it
+- [Auto Release Workflow](Auto-Release-Workflow) - Automated versioning and releases
 
 ## Features
 
